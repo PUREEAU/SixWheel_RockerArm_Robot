@@ -1,35 +1,18 @@
 *.ppt
 *.pptx
 
-
-
-#/Project/.vscode/
-#/Project/.pack/
-#/Project/.eide/
-#/Project/.cmsis/
-
-#/Project/build/
-#/Project/Listings/
-#/Project/output/
-
-
-
-# /Project/EventRecorderStub.scvd
-# /Project/project.uvguix*
-# /Project/JLinkLog.txt
-# /Project/JLinkSettings.ini
-# /Project/project.uvoptx
-# /Project/RTE_Components.h
-# /Project/project.code-workspace
-
-#*.o
-#*.obj
-#*.exe
-#*.dll
-#*.so
-#*.dylib
-#*.out
-#Debug/
-#Release/
-
-
+# Keil MDK-ARM 生成文件
+*.lst
+*.scvd
+*.o
+*.d
+*.crf
+*.axf
+*.bin
+*.htm
+*.map
+*.bak
+DebugConfig/
+RTE/_*
+Listings/
+Objects/
