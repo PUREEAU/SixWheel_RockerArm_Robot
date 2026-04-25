@@ -2,8 +2,8 @@
 *.pptx
 
 # Keil MDK-ARM 生成文件
-*.lst
-*.scvd
+#*.lst
+#*.scvd
 *.o
 *.d
 *.crf
@@ -16,3 +16,5 @@ DebugConfig/
 RTE/_*
 Listings/
 Objects/
+
+
